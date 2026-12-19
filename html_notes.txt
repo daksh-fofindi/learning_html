@@ -1,0 +1,36 @@
+==============NOTE==============
+This html notes is for personal use only
+it is not perfect notes it has only basic topics and methods to remember.
+it is not ment for study purpose it is only for my personal use.
+But if you find this notes useful you can conside this if you like the notes and understand it.
+This python notes is not made for teaching purposes.
+Any act will not be considered as mistake of this notes.
+Thank you
+===============================
+
+HTML =  structure/layout
+CSS = style
+JAVA SCRIPT = logic
+
+HTML = hyper text markup language
+html is the code that is used to structure a web
+page and its content.
+The component used to design the structure of
+websites are called html tags.
+
+webpage->right clcik->view page source
+
+Basic html page:
+<!DOCTYPE html>     tells browser you are using HTML5
+<html>      root of html document
+    <head>      container for metadata
+        <title>My First Page</title>        page title
+    </head>
+    <body>      contains all data requires by the browser
+        <p>Hello world</p>      paragraph tag
+    </body>
+</html>
+comments:
+<!-- this is my comment -->
+
+html is not case sensitive
